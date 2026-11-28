@@ -1,0 +1,5 @@
+services:
+  lab:
+    build: .
+    network_mode: "none"
+    command: ["python3", "-m", "tests.test_lab"]
